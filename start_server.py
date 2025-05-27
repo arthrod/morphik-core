@@ -15,6 +15,7 @@ from dotenv import load_dotenv
 
 from core.config import get_settings
 from core.logging_config import setup_logging
+from security import safe_command
 
 # Global variable to store the worker process
 worker_process = None
@@ -109,8 +110,7 @@ def start_arq_worker():
         worker_cmd = [sys.executable, "-m", "arq", "core.workers.ingestion_worker.WorkerSettings"]
 
         # Start the worker with output redirected to log files
-        worker_process = subprocess.Popen(
-            worker_cmd,
+        worker_process = safe_command.run(subprocess.Popen, worker_cmd,
             stdout=worker_log,
             stderr=worker_log,
             env=dict(os.environ, PYTHONUNBUFFERED="1"),  # Ensure unbuffered output
