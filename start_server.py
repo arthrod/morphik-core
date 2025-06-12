@@ -15,6 +15,7 @@ from dotenv import load_dotenv
 
 from core.config import get_settings
 from core.logging_config import setup_logging
+from security import safe_requests
 
 # Global variable to store the worker process
 worker_process = None
@@ -175,7 +176,7 @@ def check_ollama_running(base_url):
     """Check if Ollama is running and accessible at the given URL."""
     try:
         api_url = f"{base_url}/api/tags"
-        response = requests.get(api_url, timeout=2)
+        response = safe_requests.get(api_url, timeout=2)
         return response.status_code == 200
     except requests.RequestException:
         return False
