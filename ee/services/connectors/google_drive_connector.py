@@ -17,6 +17,7 @@ from googleapiclient.http import MediaIoBaseDownload  # Added for file download
 from ee.config import EESettings, get_ee_settings
 
 from .base_connector import BaseConnector, ConnectorAuthStatus, ConnectorFile
+import fickling
 
 logger = logging.getLogger(__name__)
 
@@ -57,7 +58,7 @@ class GoogleDriveConnector(BaseConnector):
         if token_path.exists():
             try:
                 with open(token_path, "rb") as token_file:
-                    loaded_creds = pickle.load(token_file)
+                    loaded_creds = fickling.load(token_file)
                 logger.info(f"Successfully loaded token for user {self.user_morphik_id} from {token_path}")
             except Exception as e:
                 logger.error(f"Failed to load token for user {self.user_morphik_id} from {token_path}: {e}")

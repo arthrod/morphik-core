@@ -3,6 +3,7 @@ import pytest
 from core.cache.llama_cache import LlamaCache
 from core.models.completion import CompletionResponse
 from core.models.documents import Document
+import fickling
 
 # TEST_MODEL = "QuantFactory/Llama3.2-3B-Enigma-GGUF"
 TEST_MODEL = "QuantFactory/Dolphin3.0-Llama3.2-1B-GGUF"
@@ -154,7 +155,7 @@ def test_cache_state_persistence():
 
         # Load from file
         with open(cache_file, "rb") as f:
-            loaded_state_bytes = pickle.load(f)
+            loaded_state_bytes = fickling.load(f)
 
         # # Verify state bytes match
         # assert state_bytes == loaded_state_bytes
