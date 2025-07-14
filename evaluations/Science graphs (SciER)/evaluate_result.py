@@ -90,7 +90,7 @@ class OpenAIEmbedding:
                 f"{self.api_base}/embeddings",
                 headers=headers,
                 json={"model": self.model_name, "input": text, "encoding_format": "float"},
-            )
+            timeout=60)
 
             self.last_request_time = time.time()
 
@@ -152,7 +152,7 @@ class OpenAIEmbedding:
                         f"{self.api_base}/embeddings",
                         headers=headers,
                         json={"model": self.model_name, "input": batch, "encoding_format": "float"},
-                    )
+                    timeout=60)
 
                     self.last_request_time = time.time()
 
