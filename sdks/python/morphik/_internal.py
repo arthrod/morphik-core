@@ -74,7 +74,7 @@ class _MorphikClientLogic:
         self._base_url = f"{'http' if self._is_local else 'https'}://{host}"
 
         # Basic token validation
-        jwt.decode(self._auth_token, options={"verify_signature": False})
+        jwt.decode(self._auth_token, options={"verify_signature": True})
 
     def _convert_rule(self, rule: RuleOrDict) -> Dict[str, Any]:
         """Convert a rule to a dictionary format"""
