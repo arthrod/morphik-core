@@ -279,7 +279,7 @@ pymongo==4.7.1
 PyMuPDF==1.25.5
 pypandoc==1.13
 pyparsing==3.1.2
-pypdf==4.3.1
+pypdf==6.9.2
 pypdfium2==4.30.0
 pyproject-flake8==7.0.0
 pyproject_hooks==1.2.0
