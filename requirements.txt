@@ -189,7 +189,7 @@ narwhals==1.26.0
 nest-asyncio==1.6.0
 networkx==3.3
 nh3==0.2.20
-nltk==3.8.1
+nltk==3.9.4
 nodeenv==1.9.1
 numpy==1.26.4
 oauthlib==3.2.2
