@@ -285,7 +285,7 @@ pyproject-flake8==7.0.0
 pyproject_hooks==1.2.0
 pyright==1.1.399
 pytesseract==0.3.10
-pytest==8.2.0
+pytest==9.0.3
 pytest-asyncio==0.24.0
 python-dateutil==2.9.0.post0
 python-docx==1.1.2
