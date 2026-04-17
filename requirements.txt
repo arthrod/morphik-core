@@ -152,7 +152,7 @@ langchain==0.2.17
 langchain-community==0.2.17
 langchain-core==0.2.43
 langchain-openai==0.1.25
-langchain-text-splitters==0.2.4
+langchain-text-splitters==1.1.2
 langdetect==1.0.9
 langsmith==0.1.147
 lap==0.5.12
