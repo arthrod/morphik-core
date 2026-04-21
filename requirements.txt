@@ -162,7 +162,7 @@ litellm==1.67.5
 llama_cpp_python==0.3.5
 llvmlite==0.43.0
 lmnr==0.4.60
-lxml==5.3.1
+lxml==6.1.0
 lxml_html_clean==0.4.1
 lz4==4.3.3
 MainContentExtractor==0.0.4
