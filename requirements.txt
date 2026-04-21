@@ -289,7 +289,7 @@ pytest==8.2.0
 pytest-asyncio==0.24.0
 python-dateutil==2.9.0.post0
 python-docx==1.1.2
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 python-iso639==2024.4.27
 python-jose==3.3.0
 python-magic==0.4.27
