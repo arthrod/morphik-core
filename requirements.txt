@@ -293,7 +293,7 @@ python-dotenv==1.0.1
 python-iso639==2024.4.27
 python-jose==3.3.0
 python-magic==0.4.27
-python-multipart==0.0.9
+python-multipart==0.0.27
 python-oxmsg==0.0.1
 python-pptx==0.6.23
 pytubefix==8.8.5
