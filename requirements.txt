@@ -158,7 +158,7 @@ langsmith==0.1.147
 lap==0.5.12
 layoutparser==0.3.4
 lazy_loader==0.4
-litellm==1.67.5
+litellm==1.84.0
 llama_cpp_python==0.3.5
 llvmlite==0.43.0
 lmnr==0.4.60
