@@ -154,7 +154,7 @@ langchain-core==0.2.43
 langchain-openai==0.1.25
 langchain-text-splitters==0.2.4
 langdetect==1.0.9
-langsmith==0.1.147
+langsmith==0.8.18
 lap==0.5.12
 layoutparser==0.3.4
 lazy_loader==0.4
